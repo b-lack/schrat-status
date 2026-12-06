@@ -1,7 +1,7 @@
 url: https://db.schrat.eco/rest/v1/schema_tags?select=id&limit=1
 status: up
 code: 200
-responseTime: 317
-lastUpdated: 2026-12-05T23:06:48.440Z
+responseTime: 524
+lastUpdated: 2026-12-06T23:06:57.785Z
 startTime: 2026-10-29T20:06:27.376Z
 generator: Upptime <https://github.com/upptime/upptime>
