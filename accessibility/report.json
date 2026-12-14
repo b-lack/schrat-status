@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T04:25:01.648Z",
+  "generatedAt": "2026-12-14T04:29:30.745Z",
   "standard": "WCAG 2.1 Level A und AA",
   "tool": "axe-core 4.10.2",
   "summary": {
@@ -295,7 +295,7 @@
               ],
               "count": 1,
               "examples": [
-                ".project-group__add,.button-inner"
+                ".ion-color,.button-inner"
               ]
             }
           ]
